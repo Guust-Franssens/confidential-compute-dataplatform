@@ -1,0 +1,21 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+
+# Editor / OS
+.vscode/
+.DS_Store
+
+# Secrets / local config
+.env
+.env.local
+
+# Power BI: commit PBIP, never .pbix or machine-specific project files
+*.pbix
+**/.pbi/cache.abf
+**/.pbi/localSettings.json
+**/.pbi/editorSettings.json

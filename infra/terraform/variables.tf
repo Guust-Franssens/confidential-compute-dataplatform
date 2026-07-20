@@ -21,11 +21,6 @@ variable "workspace_name" {
   description = "Azure Databricks workspace name."
 }
 
-variable "storage_account_name" {
-  type        = string
-  description = "Globally-unique ADLS Gen2 account name for Unity Catalog managed storage (3-24 lowercase alphanumerics)."
-}
-
 variable "confidential_node_type" {
   type        = string
   default     = "Standard_DC4ads_v6"

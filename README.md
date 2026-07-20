@@ -45,7 +45,7 @@ ready-to-run seed command. Confidential-VM quota is a documented prerequisite (s
 
 ```bash
 cd infra/terraform
-cp terraform.tfvars.example terraform.tfvars   # set subscription_id + a unique storage_account_name
+cp terraform.tfvars.example terraform.tfvars   # set subscription_id
 terraform init && terraform apply
 ```
 

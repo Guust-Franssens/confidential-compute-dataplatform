@@ -1,7 +1,6 @@
 # Copy to terraform.tfvars and fill in. terraform.tfvars is gitignored.
-subscription_id      = "00000000-0000-0000-0000-000000000000"
-location             = "swedencentral"
-storage_account_name = "dbxconfdemo0001" # must be globally unique, 3-24 lowercase alphanumerics
+subscription_id = "00000000-0000-0000-0000-000000000000"
+location        = "swedencentral"
 
 # Optional overrides:
 # workspace_name         = "dbx-confidential-demo"

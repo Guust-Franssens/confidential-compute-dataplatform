@@ -21,6 +21,7 @@ __pycache__/
 *.tfvars
 !*.tfvars.example
 crash.log
+*.log
 
 # Power BI: commit PBIP, never .pbix or machine-specific project files
 *.pbix

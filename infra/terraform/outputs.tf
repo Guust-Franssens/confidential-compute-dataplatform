@@ -18,17 +18,7 @@ output "http_path" {
   value       = "sql/protocolv1/o/${azurerm_databricks_workspace.this.workspace_id}/${databricks_cluster.confidential.id}"
 }
 
-output "catalog" {
-  description = "Unity Catalog catalog created for the demo."
-  value       = databricks_catalog.this.name
-}
-
-output "schema" {
-  description = "Schema created for the demo."
-  value       = databricks_schema.this.name
-}
-
 output "seed_command" {
-  description = "Post-apply command to seed the synthetic sensitive table over the confidential endpoint."
-  value       = "uv run python scripts/seed_sensitive_data.py --cluster-name ${var.cluster_name} --catalog ${databricks_catalog.this.name} --schema ${databricks_schema.this.name}"
+  description = "Post-apply command to create + seed the synthetic sensitive table over the confidential endpoint."
+  value       = "uv run python scripts/seed_sensitive_data.py --cluster-name ${var.cluster_name} --catalog ${var.catalog_name} --schema ${var.schema_name}"
 }

@@ -1,0 +1,11 @@
+# Copy to terraform.tfvars and fill in. terraform.tfvars is gitignored.
+subscription_id      = "00000000-0000-0000-0000-000000000000"
+location             = "swedencentral"
+storage_account_name = "dbxconfdemo0001" # must be globally unique, 3-24 lowercase alphanumerics
+
+# Optional overrides:
+# workspace_name         = "dbx-confidential-demo"
+# confidential_node_type = "Standard_DC4ads_v6"
+# catalog_name           = "confidential_demo"
+# schema_name            = "sensitive"
+# autotermination_minutes = 60

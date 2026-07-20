@@ -36,6 +36,21 @@ Unity Catalog governs access on both paths.
 | `scripts/dbx_common.py` | Shared helpers (endpoint resolution, ODBC connection strings, auth) |
 | `demo/DEMO_SCRIPT.md` | A run-of-show for presenting the pattern live |
 
+## Provision from scratch (Terraform)
+
+To stand up the whole thing in a **fresh tenant** (resource group, Databricks workspace, Unity
+Catalog storage + catalog/schema, and the confidential cluster), use the Terraform module in
+[`infra/terraform/`](infra/terraform/). It outputs the workspace host, the cluster HTTP Path, and a
+ready-to-run seed command. Confidential-VM quota is a documented prerequisite (see that README).
+
+```bash
+cd infra/terraform
+cp terraform.tfvars.example terraform.tfvars   # set subscription_id + a unique storage_account_name
+terraform init && terraform apply
+```
+
+If you already have a workspace, skip Terraform and use the scripts below.
+
 ## Prerequisites
 
 - An **Azure Databricks (Premium)** workspace with **Unity Catalog**.
